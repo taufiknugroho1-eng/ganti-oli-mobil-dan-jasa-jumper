@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaufalAutoService - Home Service Oli & Jas Jumper</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-slate-900 text-white p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-tighter text-yellow-400">NaufalAutoService</h1>
+            <ul class="hidden md:flex space-x-6">
+                <li><a href="#layanan" class="hover:text-yellow-400 transition">Layanan</a></li>
+                <li><a href="#booking" class="hover:text-yellow-400 transition">Booking</a></li>
+                <li><a href="#kontak" class="hover:text-yellow-400 transition">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="bg-slate-800 text-white py-20 px-4 text-center">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Mogok atau Mau Ganti Oli?</h2>
+        <p class="text-xl text-gray-300 mb-8">Kami datang ke rumah Anda. Hemat waktu, tanpa antre.</p>
+        <a href="#booking" class="bg-yellow-400 text-slate-900 px-8 py-3 rounded-full font-bold text-lg hover:bg-yellow-300 transition">Pesan Sekarang</a>
+    </header>
+
+    <section id="layanan" class="py-16 container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12">Layanan Utama Kami</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-yellow-400 hover:shadow-xl transition">
+                <i class="fas fa-oil-can text-4xl text-yellow-500 mb-4"></i>
+                <h4 class="text-2xl font-bold mb-2">Ganti Oli Home Service</h4>
+                <p class="text-gray-600 mb-4">Teknisi kami datang membawa oli berkualitas dan peralatan lengkap. Sudah termasuk pengecekan ringan. Tersedia berbagai jenis oli mobil SHELL HELLIX ASTRA , MOTUL , CASTROL , PERTAMINA. </p>
+                <span class="text-xl font-bold text-slate-800">Mulai Rp 350.000</span>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-md border-t-4 border-blue-500 hover:shadow-xl transition">
+                <i class="fas fa-bolt text-4xl text-blue-500 mb-4"></i>
+                <h4 class="text-2xl font-bold mb-2">Jumper Aki (Emergency)</h4>
+                <p class="text-gray-600 mb-4">Aki soak di pagi hari? Jangan panik. Layanan jumper cepat sampai dalam 30-45 menit ke lokasi Anda. Untuk area BOGOR KOTA, CIBINONG PEMDA, KARADENAN, SENTUL. </p>
+                <span class="text-xl font-bold text-slate-800">Mulai Rp 100.000</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="bg-slate-100 py-16 px-4">
+        <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+            <h3 class="text-2xl font-bold mb-6 text-center">Formulir Pemesanan</h3>
+            <form action="#">
+                <div class="grid grid-cols-1 gap-4">
+                    <input type="text" placeholder="Nama Lengkap" class="p-3 border rounded-lg focus:outline-yellow-400">
+                    <input type="tel" placeholder="Nomor WhatsApp" class="p-3 border rounded-lg focus:outline-yellow-400">
+                    <select class="p-3 border rounded-lg focus:outline-yellow-400">
+                        <option>Pilih Layanan</option>
+                        <option>Ganti Oli (Home Service)</option>
+                        <option>Jumper Aki (Emergency)</option>
+                    </select>
+                    <textarea placeholder="Alamat Lengkap & Merk Mobil" class="p-3 border rounded-lg h-32 focus:outline-yellow-400"></textarea>
+                    <button type="submit" class="bg-slate-900 text-white py-3 rounded-lg font-bold hover:bg-slate-800 transition">
+                        Kirim via WhatsApp 0823-1371-9305
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer id="kontak" class="bg-slate-900 text-white py-10 text-center">
+        <p class="mb-4">&copy; 2026 NaufalAutoService. Seluruh hak cipta dilindungi.</p>
+        <div class="flex justify-center space-x-6 text-2xl">
+            <a href="#" class="hover:text-yellow-400"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="hover:text-yellow-400"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
+echo "# ganti-oli-mobil-dan-jasa-jumper" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/taufiknugroho1-eng/ganti-oli-mobil-dan-jasa-jumper.git
+git push -u origin main
